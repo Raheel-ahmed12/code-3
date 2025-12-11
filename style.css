@@ -1,0 +1,23 @@
+*{
+   
+    border: 1px solid rgb(55, 70, 3);}
+h1{
+ background-color: rgb(219, 202, 180);
+font-size: x-large; 
+}
+label{
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: rgb(207, 212, 186);
+}
+
+input{background-color: aliceblue;
+    height: 10px;
+    line-height: 10px;
+    border-radius: 20px;
+}
+button{
+    color: pink;
+}
+    
+
